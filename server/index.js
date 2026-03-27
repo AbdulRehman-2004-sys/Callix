@@ -16,7 +16,7 @@ const PORT = process.env.PORT;
 
 
 const corsOption = {
-    origin: process.env.CLIENT_URL,
+    origin: process.env.CLIENT_URL ? process.env.CLIENT_URL.split(',') : '*',
     credentials:true
 }
 
